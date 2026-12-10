@@ -67,7 +67,10 @@ export function shorten(text: string, streaming = false) {
 export function tidy(text: string) {
   return text
     .replace(/\*[^*]*\*?/g, "")
-    .replace(/\([^)]*(?:laugh|chuckle|wink|grin|smile)[^)]*\)/gi, "")
+    .replace(/\([^)]*\)?/g, "")
+    .replace(/\[[^\]]*\]?/g, "")
+    .replace(/\s+([.,!?])/g, "$1")
+    .replace(/([.!?]),\s*\./g, "$1")
     .replace(/[\p{Extended_Pictographic}‍️]/gu, "")
     .replace(/^\s*(?:santa(?: clown)?\s*:)\s*/i, "")
     .replace(/\s{2,}/g, " ")
