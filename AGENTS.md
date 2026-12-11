@@ -68,6 +68,7 @@ Setup: run `supabase/schema.sql`, turn on anonymous sign-ins, and copy `.env.exa
 ## Scope
 
 - **Screen:** Santa's face beside the chat, stacked on a phone.
+- **Demo:** the "Watch demo" button plays `public/demo.mp4`, a walkthrough video.
 - **Voice:** on by default, deep and slow. Uses the browser's own speech: macOS/iOS "Grandpa" voice if present, else the deepest male English voice, pitched down (`app/voice.ts`). The speaker button mutes him.
 - **Skip:** login screen, chat history page, voice input.
 
@@ -77,6 +78,7 @@ Setup: run `supabase/schema.sql`, turn on anonymous sign-ins, and copy `.env.exa
 | --- | --- |
 | `app/santa-clown.tsx` | Page UI and conversation flow |
 | `app/santa-face.tsx` | SVG face, one look per mood |
+| `app/demo-video.tsx` | "Watch demo" button and video pop-up |
 | `app/mind.ts` | Mood detection, safety check, joke book, prompts. No React |
 | `app/brain.ts` | Loads and calls the model |
 | `app/brain.worker.ts` | Runs the model off the main thread |

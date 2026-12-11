@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import type { ChatCompletionMessageParam } from "@mlc-ai/web-llm";
 import { SantaFace } from "./santa-face";
+import { DemoVideo } from "./demo-video";
 import {
   crisisReply,
   faces,
@@ -304,9 +305,12 @@ export function SantaClown() {
             <small>The North Pole&apos;s least qualified psychologist</small>
           </span>
         </div>
-        <span className="pill">
-          <i /> The tent is open
-        </span>
+        <div className="top-actions">
+          <DemoVideo />
+          <span className="pill">
+            <i /> The tent is open
+          </span>
+        </div>
       </header>
 
       <main className="grid">
